@@ -2,8 +2,10 @@
 <html lang="ja"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ニャン闘家の育て方（Neko Fighter Idle）プライバシーポリシー">
+  <meta name="description" content="ニャン闘家の育て方（NekoFighterIdle）プライバシーポリシー">
   <title>「ニャン闘家の育て方」プライバシーポリシー | TailWindsStudio</title>
+  <link rel="alternate" hreflang="ko" href="https://tailwindsstudio.com/NekoFighterIdle-Privacy/">
+  <link rel="alternate" hreflang="ja" href="https://tailwindsstudio.com/NekoFighterIdle-Privacy/ja/">
   <style>
     :root {
       color-scheme: light;
@@ -190,6 +192,35 @@
       }
     }
 
+    /* Language switch: kept apart from the legal menu, which stays the same (untranslated) on every language page. */
+    .lang-switch {
+      display: flex;
+      justify-content: flex-end;
+      gap: 6px;
+      margin: 0 0 12px;
+      font-size: 14px;
+    }
+
+    .lang-switch a,
+    .lang-switch span {
+      padding: 5px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .lang-switch span {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lang-switch a:hover,
+    .lang-switch a:focus-visible {
+      background: var(--accent-soft);
+    }
+
     /* Japanese line breaking: the Korean page keeps words whole (keep-all), which leaves long unbroken Japanese lines. */
     body, p, li, td, th, .summary, .notice, .contact { word-break: normal; overflow-wrap: anywhere; line-break: strict; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
@@ -198,11 +229,16 @@
 </head>
 <body>
   <main>
-    <nav class="legal-nav" aria-label="法的事項">
-      <a href="./" aria-current="page">プライバシーポリシー</a>
-      <a href="../" lang="ko">한국어</a>
-      <a href="../terms.html">利用規約（韓国語）</a>
-      <a href="../copyright.html">著作権・ライセンス（韓国語）</a>
+    <nav class="lang-switch" aria-label="言語">
+      <a href="../" lang="ko" hreflang="ko">한국어</a>
+      <span aria-current="true">日本語</span>
+    </nav>
+
+    <nav class="legal-nav" aria-label="법적 고지">
+      <a href="./" aria-current="page">개인정보 처리방침</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../copyright.html">저작권 및 라이선스</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfN6uTSZF8rpNtqdFiNNiAoPmC08HmLjRTKdlp6t_hN7SJreA/viewform" target="_blank" rel="noopener noreferrer">계정 탈퇴 신청</a>
     </nav>
 
     <header>
@@ -210,7 +246,7 @@
       <h1>「ニャン闘家の育て方」プライバシーポリシー</h1>
       <p class="meta">制定日：2026年12月2日（日本の利用者向け）</p>
       <div class="summary">
-        TailWindsStudio（以下「運営者」）は、「ニャン闘家の育て方」（英語名：Neko Fighter Idle、以下「本サービス」）の利用者の個人情報を大切に扱い、日本の個人情報の保護に関する法律（以下「個人情報保護法」）、運営者の所在国である大韓民国の関係法令、ならびに Google Play および App Store のポリシーに従って、個人情報を適切に取り扱うよう努めます。
+        TailWindsStudio（以下「運営者」）は、「ニャン闘家の育て方」（英語名：NekoFighterIdle、以下「本サービス」）の利用者の個人情報を大切に扱い、日本の個人情報の保護に関する法律（以下「個人情報保護法」）、運営者の所在国である大韓民国の関係法令、ならびに Google Play および App Store のポリシーに従って、個人情報を適切に取り扱うよう努めます。
       </div>
     </header>
 
@@ -373,7 +409,7 @@
       <h2>11. 個人情報に関するお問い合わせ窓口</h2>
       <div class="contact">
         <p><strong>運営者：</strong>TailWindsStudio</p>
-        <p><strong>サービス：</strong>ニャン闘家の育て方（Neko Fighter Idle）</p>
+        <p><strong>サービス：</strong>ニャン闘家の育て方（NekoFighterIdle）</p>
         <p><strong>メール：</strong><a href="mailto:support@tailwindsstudio.com">support@tailwindsstudio.com</a></p>
       </div>
       <p>個人情報の取り扱いに関するお問い合わせ、苦情または権利の行使は、上記のメールアドレスまでご連絡ください。運営者の住所および代表者の氏名は、お問い合わせいただければ遅滞なく回答します。</p>
@@ -387,7 +423,7 @@
     <footer>
       <p>© 2026 TailWindsStudio. All rights reserved.</p>
       <p>本ポリシーは、韓国語版プライバシーポリシーを基に、本サービスの実際の機能と確認済みの外部サービス構成に合わせて日本の利用者向けに作成したものです。</p>
-      <p><a href="../" lang="ko">韓国語版（한국어）</a> · <a href="https://tailwindsstudio.com/jp/">ニャン闘家の育て方 公式サイト</a></p>
+      <p><a href="../terms.html">이용약관</a> · <a href="../copyright.html">저작권 및 라이선스</a> · <a href="https://tailwindsstudio.com/jp/">ニャン闘家の育て方 公式サイト</a></p>
     </footer>
   </main>
 </body>
